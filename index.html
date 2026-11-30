@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e9dacc" />
+    <title>The Memory Room — 내향인 프로젝트</title>
+  </head>
+  <body>
+    <canvas id="world" aria-label="걸어서 탐험하는 3D 기억의 방"></canvas>
+    <div id="vignette"></div>
+    <div id="crosshair" aria-hidden="true">✦</div>
+    <header class="hud">
+      <div class="brand"><small>THE INTROVERT PROJECT / PRIVATE ROOM</small><strong>The Memory Room</strong></div>
+      <div class="hud-right"><span id="location">입구</span><button id="map-toggle" type="button">지도 <kbd>M</kbd></button></div>
+    </header>
+    <div id="prompt" class="prompt hidden"></div>
+    <div id="memory" class="memory hidden" role="status"><span class="eyebrow">A LITTLE MEMORY</span><h2 id="memory-title"></h2><p id="memory-body"></p><span class="memory-hint">E 또는 클릭하여 닫기</span></div>
+    <aside id="map" class="map hidden" aria-label="방 지도"><div class="map-head"><span class="eyebrow">YOUR LITTLE WORLD</span><button id="map-close" type="button" aria-label="지도 닫기">×</button></div><h2>방의 지도</h2><div class="map-drawing"><div class="map-room"><span class="map-window">창가 전망대</span><span class="map-bed">침대 언덕<br>이불 동굴</span><span class="map-desk">책상 숲<br>아지트</span><span class="map-fabric">천 터널</span><span class="map-drawer">서랍</span><span id="map-player">●</span></div></div><ol id="visited-list"></ol><p class="map-footer">걷고, 바라보고, 가까이에서 E를 누르세요.</p></aside>
+    <div id="pause" class="overlay"><div class="intro-card"><span class="eyebrow">THE INTROVERT PROJECT · PRIVATE ROOM 01</span><h1>어릴 적 방은<br><em>하나의 세계였다.</em></h1><p>익숙한 침대가 언덕이 되고, 이불은 동굴이 됩니다. 작은 눈높이로 기억 속 방을 천천히 걸어보세요.</p><div class="intro-layout"><div class="controls"><div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>걷기</span></div><div><span class="mouse">◉</span><span>마우스로 둘러보기</span></div><div><kbd>E</kbd><span>사물 살펴보기</span></div><div><kbd>M</kbd><span>지도 열기</span></div><div><kbd>Esc</kbd><span>잠시 멈추기</span></div></div><div class="intro-map">입구 → 이불 동굴 → 침대 언덕 → 창가 전망대 → 책상 숲 → 천 터널 → 서랍 아카이브<div class="intro-map-note">길은 다시 방의 가운데로 이어집니다.</div></div></div><button id="enter" class="enter" type="button">방으로 들어가기 <span>↗</span></button><small class="intro-foot">소리는 기본으로 꺼져 있습니다. 혼자 탐험하는 개인 공간입니다.</small></div></div>
+    <footer class="footer"><span>WASD 이동 · 마우스 시선 · E 살펴보기 · M 지도 · Esc 멈춤</span><span id="progress">0 / 7 기억 발견</span></footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
